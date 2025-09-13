@@ -1,0 +1,38 @@
+{
+  "guilds": {
+    "0": {
+      "balances": {},
+      "inventories": {},
+      "history": []
+    },
+    "1407090171479855169": {
+      "balances": {
+        "1134145579031728198": 3893
+      },
+      "inventories": {},
+      "history": [
+        "[14:09:26] 👷 igor204918 trabajó y ganó **952 JCoins**",
+        "[14:09:36] 🎲 igor204918 tiró 1 y perdió 100 JCoins",
+        "[14:09:50] 🎰 igor204918 🍒🍋🍋 perdió 1 JCoins",
+        "[22:49:10] 👷 igor204918 trabajó y ganó **696 JCoins**",
+        "[22:49:19] 🎁 igor204918 cobró daily: **2.346 JCoins**"
+      ]
+    },
+    "1409543791614103592": {
+      "balances": {
+        "1134145579031728198": 1111,
+        "323044003467624458": 500
+      },
+      "inventories": {},
+      "history": [
+        "[22:42:37] 👷 igor204918 trabajó y ganó **1.111 JCoins**",
+        "[22:43:17] 👷 SrJuNi0r trabajó y ganó **1.195 JCoins**",
+        "[22:43:31] 🎰 SrJuNi0r ⭐🍒⭐ perdió 195 JCoins",
+        "[22:43:49] 🎲 SrJuNi0r perdió 500 JCoins apostando"
+      ]
+    }
+  },
+  "config": {
+    "currency": "JCoins"
+  }
+}

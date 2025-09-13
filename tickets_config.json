@@ -1,0 +1,19 @@
+{
+  "postulaciones_channel_id": "1414969938291982388",
+  "postulaciones_open": true,
+  "panel_message_id": "1416197693524414525",
+  "postulaciones_post_channel": "1414969938002579583",
+  "banned_postulations": {},
+  "active_inactivity_timers": {
+    "1416197434685653106": {
+      "last_activity": "2025-09-12T23:03:11.234000+00:00"
+    }
+  },
+  "panel_channel_id": "1414969938291982390",
+  "1414969930369073236": {
+    "panel": {
+      "message_id": 1416204250614071366,
+      "channel_id": 1414969938291982390
+    }
+  }
+}
